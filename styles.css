@@ -1,0 +1,146 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+}
+
+.gradient-bg {
+    background: linear-gradient(135deg, #1e3a8a 0%, #3b82f6 50%, #60a5fa 100%);
+}
+
+.seidor-blue {
+    background: #1e3a8a;
+}
+
+.seidor-cyan {
+    background: #06b6d4;
+}
+
+.hover-scale {
+    transition: transform 0.2s ease-in-out;
+}
+
+.hover-scale:hover {
+    transform: scale(1.02);
+}
+
+.card-shadow {
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+}
+
+/* Print styles */
+@media print {
+    /* Forçar impressão de cores e backgrounds */
+    * {
+        -webkit-print-color-adjust: exact !important;
+        print-color-adjust: exact !important;
+        color-adjust: exact !important;
+    }
+
+    body {
+        -webkit-print-color-adjust: exact !important;
+        print-color-adjust: exact !important;
+        color-adjust: exact !important;
+    }
+
+    .no-print {
+        display: none !important;
+    }
+
+    .print-page {
+        page-break-after: always;
+        page-break-inside: avoid;
+    }
+
+    /* Garantir que gradientes sejam impressos */
+    .gradient-bg {
+        background: linear-gradient(135deg, #1e3a8a 0%, #3b82f6 50%, #60a5fa 100%) !important;
+        -webkit-print-color-adjust: exact !important;
+        print-color-adjust: exact !important;
+    }
+
+    /* Garantir cores de fundo em elementos */
+    .bg-blue-50,
+    .bg-blue-600,
+    .bg-cyan-500,
+    .bg-gray-50,
+    .bg-gray-800,
+    .bg-gray-900,
+    .bg-white,
+    .bg-yellow-50,
+    .bg-green-50,
+    .bg-purple-50,
+    .bg-orange-50,
+    .bg-indigo-50,
+    .bg-teal-50,
+    [class*="bg-gradient"],
+    [class*="from-"],
+    [class*="to-"] {
+        -webkit-print-color-adjust: exact !important;
+        print-color-adjust: exact !important;
+        color-adjust: exact !important;
+    }
+
+    /* Garantir bordas coloridas */
+    [class*="border-blue"],
+    [class*="border-cyan"],
+    [class*="border-yellow"],
+    [class*="border-green"],
+    [class*="border-purple"],
+    [class*="border-orange"],
+    [class*="border-indigo"],
+    [class*="border-teal"] {
+        -webkit-print-color-adjust: exact !important;
+        print-color-adjust: exact !important;
+    }
+
+    /* Garantir textos coloridos */
+    [class*="text-blue"],
+    [class*="text-cyan"],
+    [class*="text-white"],
+    [class*="text-gray"] {
+        -webkit-print-color-adjust: exact !important;
+        print-color-adjust: exact !important;
+    }
+
+    /* Remover sombras que podem ficar estranhas na impressão */
+    .card-shadow {
+        box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1) !important;
+    }
+
+    /* Ajustar margens de página */
+    @page {
+        margin: 1cm;
+        size: A4;
+    }
+
+    /* Garantir que elementos com backdrop-blur sejam visíveis */
+    .backdrop-blur-lg {
+        backdrop-filter: none !important;
+        -webkit-backdrop-filter: none !important;
+    }
+}
+
+/* Loading animation */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(10px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.animate-fade-in {
+    animation: fadeIn 0.3s ease-in-out;
+}

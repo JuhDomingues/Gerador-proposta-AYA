@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+
+    <!-- SEO Meta Tags -->
+    <title>Gerador de Propostas AYA - SEIDOR | Plataforma de IA para Negócios</title>
+    <meta name="description" content="Gerador de propostas comerciais da plataforma AYA by SEIDOR. Crie propostas personalizadas de agentes de inteligência artificial para seu negócio.">
+    <meta name="keywords" content="AYA, SEIDOR, IA, Inteligência Artificial, Agentes, Propostas, Chatbot, Automação">
+    <meta name="author" content="SEIDOR Brasil">
+    <meta name="robots" content="index, follow">
+
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://seidor.com/">
+    <meta property="og:title" content="Gerador de Propostas AYA - SEIDOR">
+    <meta property="og:description" content="Crie propostas comerciais personalizadas da plataforma AYA - Agentes de IA conectados">
+    <meta property="og:image" content="https://seidor.com/og-image.jpg">
+
+    <!-- Twitter -->
+    <meta property="twitter:card" content="summary_large_image">
+    <meta property="twitter:url" content="https://seidor.com/">
+    <meta property="twitter:title" content="Gerador de Propostas AYA - SEIDOR">
+    <meta property="twitter:description" content="Crie propostas comerciais personalizadas da plataforma AYA - Agentes de IA conectados">
+    <meta property="twitter:image" content="https://seidor.com/og-image.jpg">
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/x-icon" href="/favicon.ico">
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+
+    <!-- Preload Critical Resources -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="preconnect" href="https://unpkg.com">
+    <link rel="preconnect" href="https://cdn.tailwindcss.com">
+
+    <!-- Stylesheets -->
+    <link rel="stylesheet" href="styles.css">
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- React Production Build -->
+    <script crossorigin src="https://unpkg.com/react@18/umd/react.production.min.js"></script>
+    <script crossorigin src="https://unpkg.com/react-dom@18/umd/react-dom.production.min.js"></script>
+    <script src="https://unpkg.com/@babel/standalone/babel.min.js"></script>
+
+    <!-- Service Worker Registration -->
+    <script>
+        if ('serviceWorker' in navigator) {
+            window.addEventListener('load', () => {
+                navigator.serviceWorker.register('/service-worker.js')
+                    .then(registration => console.log('SW registered:', registration))
+                    .catch(error => console.log('SW registration failed:', error));
+            });
+        }
+    </script>
+
+    <!-- Performance Monitoring -->
+    <script>
+        window.addEventListener('load', () => {
+            if (window.performance && window.performance.timing) {
+                const perfData = window.performance.timing;
+                const pageLoadTime = perfData.loadEventEnd - perfData.navigationStart;
+                console.log('Page Load Time:', pageLoadTime + 'ms');
+            }
+        });
+    </script>
+</head>
+<body class="bg-gray-50">
+    <!-- App Root -->
+    <div id="root"></div>
+
+    <!-- Loading Fallback -->
+    <noscript>
+        <div style="padding: 40px; text-align: center; font-family: Arial, sans-serif;">
+            <h1>JavaScript Requerido</h1>
+            <p>Esta aplicação requer JavaScript para funcionar corretamente.</p>
+            <p>Por favor, habilite o JavaScript no seu navegador.</p>
+        </div>
+    </noscript>
+
+    <!-- Application Script -->
+    <script type="text/babel" src="app.js"></script>
+</body>
+</html>
